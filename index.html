@@ -381,7 +381,7 @@ m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.re
 var SLIDES=[];/* e.g. {src:'data:image/jpeg;base64,...',caption:'Site front view'} */
 var VIDEOS=[];/* YouTube links or IDs */
 var REVIEWS=[];/* e.g. {name:'Name',role:'Share owner',text:'Review text'} */
-var SOCIAL={facebook:'https://www.facebook.com/dwellsolutionsbd',youtube:'',instagram:''};
+var SOCIAL={facebook:'https://www.facebook.com/dwellsolutionsbd',youtube:'https://www.youtube.com/@dwellsolutions',instagram:''};
 var $=function(i){return document.getElementById(i)};
 if(SLIDES.length){$('gEmpty').hidden=true;var tk=$('track'),dt=$('dots'),paused=false;SLIDES.forEach(function(s,i){var f=document.createElement('figure'),im=document.createElement('img');im.src=s.src;im.alt=s.caption||'Project photo';im.loading='lazy';f.appendChild(im);if(s.caption){var c=document.createElement('figcaption');c.textContent=s.caption;f.appendChild(c)}tk.appendChild(f);var d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Photo '+(i+1));d.addEventListener('click',function(){to(i)});dt.appendChild(d)});
 var cnt=function(){return tk.children.length},cur=function(){return Math.round(tk.scrollLeft/tk.clientWidth)};
